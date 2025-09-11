@@ -1,0 +1,182 @@
+.main{
+    border:2px black solid;
+    margin:200px;
+    width:auto;
+    height:500px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    background-color: rgb(204, 165, 240);
+    cursor: pointer;
+}
+.c{
+    border:2px black solid;
+    height:200px;
+    width:300px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+.head{
+    border:2px black solid;
+    margin-top:60px;
+    height:130px;
+    width:165px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    border-radius: 100px 100px 0 0;
+    background-color: rgb(40, 8, 70);
+    margin-bottom:20px;
+    transform-origin: left center;
+    cursor: pointer;
+}
+.main:hover .head{
+    animation:head 1s infinite;
+}
+@keyframes head{
+0%{
+    width:200px
+}
+50%{
+    width:250px;
+}
+100%{
+    width:200px;
+}
+}
+.eye{
+    border:2px black solid;
+    margin-top:60px;
+    height:20px;
+    width:20px;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    margin:0 3px ;
+    border-radius: 100px 100px 100px 100px;
+    background-color: white;
+}
+
+.middle{
+    height:200px;
+    width:300px;
+    display: flex;
+}
+.lh{
+    border:2px black solid;
+    width:50px;
+    height:130px;
+    border-radius:30px;
+    background-color: rgb(40, 8, 70);
+    transform-origin: top center;
+}
+.main:hover .lh{
+  animation: spins-lh 1s linear infinite;
+}
+.s{
+    border:2px black solid;
+    width:200px;
+    height:150px;
+    margin: 0 20px;
+    border-radius:30px;
+    background-color: rgb(40, 8, 70);
+}
+@keyframes spin {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.main:hover .s{
+    animation: spin 1s linear infinite;
+}
+.rh{
+    border:2px black solid;
+    width:50px;
+    height:130px;
+    border-radius:30px;
+    background-color: rgb(40, 8, 70);
+    transform-origin: top center;
+}
+.main:hover .rh{
+    animation: spins-rh 1s linear infinite;
+}
+@keyframes spins-rh{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(-90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+@keyframes spins-lh{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+.lower{
+    height:200px;
+    width:300px;
+    display: flex;
+    justify-content: center;
+    margin:2px 5px;
+}
+.ll{
+    border:2px black solid;
+    width:50px;
+    height:130px;
+    margin:0 5px;
+    border-radius:30px;
+   background-color: rgb(40, 8, 70);
+    transform-origin: top center;
+}
+.main:hover .ll{
+     animation: spins-ll 1s linear infinite;
+}
+.rl{
+    border:2px black solid;
+    width:50px;
+    height:130px;
+    margin:0 5px;
+    border-radius:30px;
+   background-color: rgb(40, 8, 70); 
+ 
+    transform-origin: top center;
+}
+.main:hover .rl{
+    animation: spins-rl 1s linear infinite;
+}
+@keyframes spins-rl{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+@keyframes spins-ll{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
